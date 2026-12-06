@@ -8,7 +8,7 @@ import com.sevtinge.cemiuiler.module.base.BaseHook;
 import java.util.ArrayList;
 import java.util.Collections;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class ScramblePIN extends BaseHook {
 

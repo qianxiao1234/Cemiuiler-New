@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.library'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.github.kyuubiran'
+    compileSdk 35
+
+    defaultConfig {
+        minSdk 30
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_19
+        targetCompatibility JavaVersion.VERSION_19
+    }
+
+    kotlinOptions {
+        jvmTarget = '19'
+    }
+}
+
+dependencies {
+    implementation project(':xposed-compat')
+    implementation 'androidx.annotation:annotation:1.7.0'
+}

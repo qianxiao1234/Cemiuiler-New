@@ -29,8 +29,8 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.util.Objects;
 
-import de.robv.android.xposed.XC_MethodHook.MethodHookParam;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook.MethodHookParam;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class SunlightMode extends TileUtils {
     public static String path = null;

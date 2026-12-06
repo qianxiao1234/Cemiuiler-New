@@ -1,6 +1,6 @@
 package com.sevtinge.cemiuiler.utils
 
-import de.robv.android.xposed.callbacks.XC_LoadPackage.LoadPackageParam
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_LoadPackage.LoadPackageParam
 import org.luckypray.dexkit.DexKitBridge
 import org.luckypray.dexkit.query.enums.StringMatchType
 import org.luckypray.dexkit.query.matchers.ClassMatcher

@@ -3,9 +3,9 @@ package com.sevtinge.cemiuiler.module.hook.systemui
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.HookUtils
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils.logW
-import de.robv.android.xposed.XC_MethodHook
-import de.robv.android.xposed.XposedBridge
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 class EnableVolumeBlur : BaseHook() {
     override fun init() {

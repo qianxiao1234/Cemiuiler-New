@@ -55,7 +55,9 @@ public class MainActivity extends SettingsActivity {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        if (savedInstanceState == null) requestCta();
+        // 已移除 CTA 隐私声明弹窗：在当前 MIUI 上 securitycenter 的
+        // SystemAppPermissionDialogActivity 启动后约 400ms 自动 finish，无内容、无法交互，
+        // 且因 isCtaEnabled 始终为 false 导致每次冷启动都闪一次。此处不再触发。
         new Thread(new Runnable() {
             public void run() {
                 SearchHelper.getAllMods(MainActivity.this, savedInstanceState != null);
@@ -76,7 +78,7 @@ public class MainActivity extends SettingsActivity {
     @Override
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
-        requestCta();
+        // 不再触发 CTA（见 onCreate 注释）
     }
 
     private void requestCta() {

@@ -1,8 +1,8 @@
 package com.sevtinge.cemiuiler.module.hook.home.other;
 
 import static com.sevtinge.cemiuiler.utils.api.VoyagerApisKt.isPad;
-import static de.robv.android.xposed.XC_MethodReplacement.returnConstant;
-import static de.robv.android.xposed.XposedHelpers.callMethod;
+import static com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement.returnConstant;
+import static com.sevtinge.cemiuiler.compat.xposed.XposedHelpers.callMethod;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
@@ -23,8 +23,8 @@ import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 import java.util.ArrayList;
 import java.util.List;
 
-import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class FreeformShortcutMenu extends BaseHook {
 

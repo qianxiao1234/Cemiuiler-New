@@ -9,7 +9,7 @@ import com.sevtinge.cemiuiler.module.base.BaseHook;
 import com.sevtinge.cemiuiler.utils.PrefsUtils;
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 
-import de.robv.android.xposed.XC_MethodReplacement;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement;
 
 public class SetDeviceLevel extends BaseHook {
     Class<?> mUtil;

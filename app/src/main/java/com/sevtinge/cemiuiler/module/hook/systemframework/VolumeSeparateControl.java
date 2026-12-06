@@ -11,7 +11,7 @@ import com.sevtinge.cemiuiler.module.base.BaseHook;
 
 import java.util.Set;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class VolumeSeparateControl extends BaseHook {
 

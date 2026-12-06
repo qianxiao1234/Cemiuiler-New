@@ -14,7 +14,7 @@ import com.sevtinge.cemiuiler.utils.DexKit.dexKitBridge
 import com.sevtinge.cemiuiler.utils.DexKit.initDexKit
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils
 import com.sevtinge.cemiuiler.utils.setObjectField
-import de.robv.android.xposed.callbacks.XC_LoadPackage
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_LoadPackage
 import miui.drm.DrmManager
 import java.io.File
 

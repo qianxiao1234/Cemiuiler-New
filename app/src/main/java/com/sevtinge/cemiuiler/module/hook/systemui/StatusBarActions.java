@@ -17,8 +17,8 @@ import android.view.View;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 
-import de.robv.android.xposed.XposedBridge;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class StatusBarActions extends BaseHook {
 

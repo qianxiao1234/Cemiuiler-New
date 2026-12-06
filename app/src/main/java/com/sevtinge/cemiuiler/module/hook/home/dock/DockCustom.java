@@ -16,7 +16,7 @@ import com.sevtinge.cemiuiler.module.base.BaseHook;
 import com.sevtinge.cemiuiler.utils.BlurUtils;
 import com.sevtinge.cemiuiler.utils.DisplayUtils;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class DockCustom extends BaseHook {
 

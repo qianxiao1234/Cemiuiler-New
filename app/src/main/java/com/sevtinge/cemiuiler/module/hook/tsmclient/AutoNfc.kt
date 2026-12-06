@@ -2,7 +2,7 @@ package com.sevtinge.cemiuiler.module.hook.tsmclient
 
 import android.annotation.SuppressLint
 import android.content.Context
-import android.content.res.XModuleResources
+import com.sevtinge.cemiuiler.compat.xposed.XModuleResources
 import android.nfc.NfcAdapter
 import android.widget.Toast
 import com.github.kyuubiran.ezxhelper.ClassUtils.loadClass
@@ -14,7 +14,7 @@ import com.sevtinge.cemiuiler.R
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.module.base.BaseXposedInit.mModulePath
 import com.sevtinge.cemiuiler.utils.callMethod
-import de.robv.android.xposed.callbacks.XC_InitPackageResources
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_InitPackageResources
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch

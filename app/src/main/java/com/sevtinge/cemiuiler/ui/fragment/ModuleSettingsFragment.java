@@ -11,6 +11,7 @@ import com.sevtinge.cemiuiler.ui.fragment.base.SettingsPreferenceFragment;
 import com.sevtinge.cemiuiler.utils.BackupUtils;
 import com.sevtinge.cemiuiler.utils.DialogHelper;
 import com.sevtinge.cemiuiler.utils.PrefsUtils;
+import com.sevtinge.cemiuiler.utils.HotReloadManager;
 
 import moralnorm.appcompat.app.AppCompatActivity;
 import moralnorm.preference.DropDownPreference;
@@ -82,6 +83,14 @@ public class ModuleSettingsFragment extends SettingsPreferenceFragment
             ShellUtils.execCommand(mShellPackageName, true);
             return false;
         });*/
+
+        findPreference("prefs_key_settings_hot_reload").setOnPreferenceClickListener(preference -> {
+            int count = HotReloadManager.hotReloadAll();
+            Toast.makeText(getActivity(),
+                    count > 0 ? "Hot reload sent to " + count + " targets" : "Hot reload unavailable",
+                    Toast.LENGTH_SHORT).show();
+            return true;
+        });
 
         findPreference("prefs_key_back").setOnPreferenceClickListener(preference -> {
             final AppCompatActivity activity = (AppCompatActivity) getActivity();

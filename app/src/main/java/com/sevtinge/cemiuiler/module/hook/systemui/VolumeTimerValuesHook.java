@@ -6,7 +6,7 @@ import android.content.pm.ApplicationInfo;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 import com.sevtinge.cemiuiler.utils.Helpers;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class VolumeTimerValuesHook extends BaseHook {
 

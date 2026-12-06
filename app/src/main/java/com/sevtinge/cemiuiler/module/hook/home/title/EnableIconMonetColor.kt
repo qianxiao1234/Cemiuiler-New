@@ -4,7 +4,7 @@ import android.annotation.SuppressLint
 import android.content.res.Resources
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.module.base.BaseXposedInit
-import de.robv.android.xposed.callbacks.XC_InitPackageResources
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_InitPackageResources
 
 object EnableIconMonetColor : BaseHook() {
 

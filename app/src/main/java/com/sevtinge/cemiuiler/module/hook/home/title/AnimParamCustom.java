@@ -1,11 +1,11 @@
 package com.sevtinge.cemiuiler.module.hook.home.title;
 
-import static de.robv.android.xposed.XposedHelpers.callMethod;
+import static com.sevtinge.cemiuiler.compat.xposed.XposedHelpers.callMethod;
 
 import com.github.kyuubiran.ezxhelper.ClassUtils;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
 
 public class AnimParamCustom extends BaseHook {
     @Override

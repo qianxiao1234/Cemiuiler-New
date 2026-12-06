@@ -15,7 +15,7 @@ import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.Helpers
 import com.sevtinge.cemiuiler.utils.devicesdk.isAndroidT
 import com.sevtinge.cemiuiler.utils.devicesdk.isAndroidU
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 object CCGrid : BaseHook() {
     private val cols by lazy {
@@ -28,6 +28,8 @@ object CCGrid : BaseHook() {
         mPrefsMap.getBoolean("system_control_center_qs_tile_label")
     }
     private var scaledTileWidthDim = -1f
+    @Volatile
+    private var drawableHookInstalled = false
 
     @SuppressLint("DiscouragedApi")
     override fun init() {
@@ -307,6 +309,15 @@ object CCGrid : BaseHook() {
                 "qs_background_warning",
                 R.drawable.ic_qs_tile_bg_warning
             )
+            // 激活态（蓝色）：updateIcon() 直接 theme.getDrawable(getActiveBgDrawable(state))，
+            // getActiveBgDrawable 对非 warning 态返回 qs_background_enabled。原项目漏了这条，
+            // 导致警告态（手电筒橙）是圆矩形、普通激活态（蓝）却是圆形。补上以统一。
+            mResHook.setResReplacement(
+                "miui.systemui.plugin",
+                "drawable",
+                "qs_background_enabled",
+                R.drawable.ic_qs_tile_bg_enabled
+            )
             mCCTileCornerHook(pluginLoader)
         }
     }
@@ -337,65 +348,28 @@ object CCGrid : BaseHook() {
     }
 
     private fun mCCTileCornerHook(pluginLoader: ClassLoader?) {
-        Helpers.findAndHookMethod("miui.systemui.controlcenter.qs.tileview.ExpandableIconView",
-            pluginLoader,
-            "setCornerRadius",
-            Float::class.javaPrimitiveType,
-            object : MethodHook() {
-                override fun before(param: MethodHookParam) {
-                    val mContext = XposedHelpers.callMethod(
-                        param.thisObject,
-                        "getPluginContext"
-                    ) as Context
-                    var radius = 18f
-                    if (scaledTileWidthDim > 0) {
-                        radius *= scaledTileWidthDim / 65
+        val loader = pluginLoader ?: return
+
+        // 大磁贴圆角：ExpandableIconView.setCornerRadius（参数写回依赖兼容层 args 修复）
+        try {
+            Helpers.findAndHookMethod("miui.systemui.controlcenter.qs.tileview.ExpandableIconView",
+                loader, "setCornerRadius", Float::class.javaPrimitiveType,
+                object : MethodHook() {
+                    override fun before(param: MethodHookParam) {
+                        val ctx = XposedHelpers.callMethod(param.thisObject, "getPluginContext") as Context
+                        var radius = 18f
+                        if (scaledTileWidthDim > 0) radius *= scaledTileWidthDim / 65
+                        param.args[0] = ctx.resources.displayMetrics.density * radius
                     }
-                    param.args[0] = mContext.resources.displayMetrics.density * radius
-                }
-            })
-        Helpers.findAndHookMethod("miui.systemui.dagger.PluginComponentFactory",
-            pluginLoader,
-            "create",
-            Context::class.java,
-            object : MethodHook() {
-                override fun before(param: MethodHookParam) {
-                    val mContext = param.args[0] as Context
-                    val res = mContext.resources
-                    val enabledTileBackgroundResId = res.getIdentifier(
-                        "qs_background_enabled",
-                        "drawable",
-                        "miui.systemui.plugin"
-                    )
-                    val enabledTileColorResId = res.getIdentifier(
-                        "qs_enabled_color",
-                        "color",
-                        "miui.systemui.plugin"
-                    )
-                    val tintColor = res.getColor(enabledTileColorResId, null)
-                    val imgHook: MethodHook = object : MethodHook() {
-                        override fun before(param: MethodHookParam) {
-                            val resId = param.args[0] as Int
-                            if (resId == enabledTileBackgroundResId && resId != 0) {
-                                val enableTile = Helpers.getModuleRes(mContext)
-                                    .getDrawable(R.drawable.ic_qs_tile_bg_enabled, null)
-                                enableTile.setTint(tintColor)
-                                param.result = enableTile
-                            }
-                        }
-                    }
-                    Helpers.findAndHookMethod(
-                        "android.content.res.Resources", pluginLoader, "getDrawable",
-                        Int::class.javaPrimitiveType, imgHook
-                    )
-                    Helpers.findAndHookMethod(
-                        "android.content.res.Resources.Theme",
-                        pluginLoader,
-                        "getDrawable",
-                        Int::class.javaPrimitiveType,
-                        imgHook
-                    )
-                }
-            })
+                })
+        } catch (t: Throwable) {
+        }
+
+        // 小磁贴蓝/橙激活态（state=2）的圆矩形由上方 setResReplacement 替换
+        // qs_background_enabled / qs_background_warning 统一实现。
+        // 不再 hook getBgDrawableFromState：MIUI 中 state=1 表示「可用但未激活」
+        // （含所有动作按钮及关闭态开关），原生走 qs_background_disabled（灰）。
+        // 旧代码误把 state=1 当激活态强行染蓝，导致未打开的磁贴显示成已打开。
     }
+
 }

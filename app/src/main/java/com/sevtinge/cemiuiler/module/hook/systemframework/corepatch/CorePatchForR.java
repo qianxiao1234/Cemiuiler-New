@@ -1,8 +1,8 @@
 package com.sevtinge.cemiuiler.module.hook.systemframework.corepatch;
 
 import static com.sevtinge.cemiuiler.module.app.SystemFrameworkForCorePatch.TAG;
-import static de.robv.android.xposed.XposedHelpers.findClassIfExists;
-import static de.robv.android.xposed.XposedHelpers.findMethodExactIfExists;
+import static com.sevtinge.cemiuiler.compat.xposed.XposedHelpers.findClassIfExists;
+import static com.sevtinge.cemiuiler.compat.xposed.XposedHelpers.findMethodExactIfExists;
 
 import android.app.AndroidAppHelper;
 import android.content.pm.ApplicationInfo;
@@ -27,14 +27,14 @@ import java.util.List;
 import java.util.Map;
 import java.util.zip.ZipEntry;
 
-import de.robv.android.xposed.IXposedHookLoadPackage;
-import de.robv.android.xposed.IXposedHookZygoteInit;
-import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XC_MethodReplacement;
-import de.robv.android.xposed.XSharedPreferences;
-import de.robv.android.xposed.XposedBridge;
-import de.robv.android.xposed.XposedHelpers;
-import de.robv.android.xposed.callbacks.XC_LoadPackage;
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookLoadPackage;
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookZygoteInit;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement;
+import com.sevtinge.cemiuiler.compat.xposed.XSharedPreferences;
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_LoadPackage;
 
 public class CorePatchForR extends XposedHelper implements IXposedHookLoadPackage, IXposedHookZygoteInit {
     private final static Method deoptimizeMethod;

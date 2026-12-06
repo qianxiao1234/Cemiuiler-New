@@ -10,9 +10,9 @@ import com.github.kyuubiran.ezxhelper.HookFactory.`-Static`.createHook
 import com.github.kyuubiran.ezxhelper.finders.MethodFinder.`-Static`.methodFinder
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.devicesdk.isAndroidU
-import de.robv.android.xposed.XposedHelpers
-import de.robv.android.xposed.XposedHelpers.getAdditionalInstanceField
-import de.robv.android.xposed.XposedHelpers.setAdditionalInstanceField
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers.getAdditionalInstanceField
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers.setAdditionalInstanceField
 
 object LockScreenDoubleTapToSleep : BaseHook() {
     override fun init() {

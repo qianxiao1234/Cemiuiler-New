@@ -61,12 +61,12 @@ import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 import java.io.File;
 import java.util.Map;
 
-import de.robv.android.xposed.IXposedHookLoadPackage;
-import de.robv.android.xposed.IXposedHookZygoteInit;
-import de.robv.android.xposed.XSharedPreferences;
-import de.robv.android.xposed.XposedBridge;
-import de.robv.android.xposed.XposedHelpers;
-import de.robv.android.xposed.callbacks.XC_LoadPackage.LoadPackageParam;
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookLoadPackage;
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookZygoteInit;
+import com.sevtinge.cemiuiler.compat.xposed.XSharedPreferences;
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_LoadPackage.LoadPackageParam;
 
 public abstract class BaseXposedInit implements IXposedHookLoadPackage, IXposedHookZygoteInit {
 
@@ -163,7 +163,11 @@ public abstract class BaseXposedInit implements IXposedHookLoadPackage, IXposedH
         String packageName = lpparam.packageName;
         switch (packageName) {
             case "android" -> {
-                mSystemFramework.init(lpparam);
+                // API 102 injects the "android" package into every process that loads it;
+                // system_server-only hooks must not run in systemui and other app processes.
+                if ("system_server".equals(lpparam.processName)) {
+                    mSystemFramework.init(lpparam);
+                }
                 mVarious.init(lpparam);
             }
             case "com.android.systemui" -> {

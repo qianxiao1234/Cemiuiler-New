@@ -14,7 +14,7 @@ import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 
 import java.util.Locale;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class HideNavigationBar extends BaseHook {
     boolean run = false;

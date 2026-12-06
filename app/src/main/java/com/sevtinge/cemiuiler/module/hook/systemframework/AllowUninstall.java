@@ -1,11 +1,11 @@
 package com.sevtinge.cemiuiler.module.hook.systemframework;
 
 import dalvik.system.PathClassLoader;
-import de.robv.android.xposed.IXposedHookZygoteInit;
-import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XC_MethodReplacement;
-import de.robv.android.xposed.XposedBridge;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookZygoteInit;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement;
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class AllowUninstall implements IXposedHookZygoteInit {
 

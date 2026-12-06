@@ -11,7 +11,7 @@ static def getGitRevision() {
 }
 
 android {
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
         namespace 'com.sevtinge.cemiuiler'
@@ -43,6 +43,7 @@ android {
     packagingOptions {
         resources {
             excludes += "/META-INF/**"
+            merges += "/META-INF/xposed/**"
             excludes += "/kotlin/**"
             excludes += "/*.txt"
             excludes += "/*.bin"
@@ -84,6 +85,9 @@ android {
             versionNameSuffix "_" + DateTimeFormatter.ofPattern("yyyyMMdd").format(LocalDateTime.now())
             if (keyStoreFile != null) {
                 signingConfig signingConfigs.cemiuiler
+            } else {
+                // API 102 迁移阶段：未配置正式密钥时先用 debug 密钥签名，便于安装测试。
+                signingConfig signingConfigs.debug
             }
         }
         beta {
@@ -129,12 +133,15 @@ dependencies {
     compileOnly files('libs/miui.jar')
     compileOnly files("libs/miui-framework.jar")
 
-    compileOnly(roots.XposedApi)
+    compileOnly 'io.github.libxposed:api:102.0.0'
+    implementation project(':xposed-compat')
+    implementation project(':ezxhelper')
+    implementation files('libs/service-102.0.0-local.aar', 'libs/interface-102.0.0-local.aar')
 
     implementation 'org.luckypray:dexkit:2.0.0-rc7'
     // implementation 'org.luckypray:DexKit:1.1.8'
-    implementation 'io.github.biezhi:TinyPinyin:2.0.3.RELEASE'
-    implementation 'com.github.kyuubiran:EzXHelper:2.0.8'
+    implementation files('libs/TinyPinyin-2.0.3.RELEASE.jar')
+    implementation 'org.ahocorasick:ahocorasick:0.4.0'
     implementation "com.google.accompanist:accompanist-systemuicontroller:0.32.0"
     implementation "org.lsposed.hiddenapibypass:hiddenapibypass:4.3"
     implementation "com.google.code.gson:gson:2.10.1"

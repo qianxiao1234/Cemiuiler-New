@@ -12,8 +12,8 @@ import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.devicesdk.getAndroidVersion
 import com.sevtinge.cemiuiler.utils.devicesdk.isAndroidR
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils
-import de.robv.android.xposed.XC_MethodHook
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 @SuppressLint("StaticFieldLeak")
 object BatteryStyle : BaseHook() {

@@ -16,7 +16,7 @@ import com.sevtinge.cemiuiler.utils.Helpers;
 import java.util.ArrayList;
 import java.util.List;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 import moralnorm.os.Build;
 
 public class CemiuilerSettings extends BaseHook {

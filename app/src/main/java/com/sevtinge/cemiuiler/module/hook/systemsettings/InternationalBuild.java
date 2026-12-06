@@ -2,7 +2,7 @@ package com.sevtinge.cemiuiler.module.hook.systemsettings;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 import miui.os.Build;
 
 public class InternationalBuild extends BaseHook {

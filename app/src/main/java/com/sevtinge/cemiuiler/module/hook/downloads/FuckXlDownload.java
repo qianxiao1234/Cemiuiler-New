@@ -8,8 +8,8 @@ import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 import java.io.File;
 import java.io.FileNotFoundException;
 
-import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class FuckXlDownload extends BaseHook {
     private static final String TARGET_PACKAGE = "com.android.providers.downloads";

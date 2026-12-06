@@ -21,7 +21,7 @@ import java.util.Locale;
 import java.util.Objects;
 import java.util.TimeZone;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class SelectiveHideIconForAlarmClock extends BaseHook {
 

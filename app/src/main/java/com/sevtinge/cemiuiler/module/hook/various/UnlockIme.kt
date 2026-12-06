@@ -18,7 +18,7 @@ import com.sevtinge.cemiuiler.utils.log.AndroidLogUtils.LogD
 import com.sevtinge.cemiuiler.utils.log.AndroidLogUtils.LogE
 import com.sevtinge.cemiuiler.utils.log.AndroidLogUtils.LogI
 import com.sevtinge.cemiuiler.utils.setStaticObjectField
-import de.robv.android.xposed.callbacks.XC_LoadPackage
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_LoadPackage
 
 object UnlockIme : BaseHook() {
     private val miuiImeList: List<String> = listOf(

@@ -12,9 +12,9 @@ import java.lang.reflect.Method;
 import java.util.function.BiConsumer;
 import java.util.function.BiPredicate;
 
-import de.robv.android.xposed.XC_MethodReplacement;
-import de.robv.android.xposed.XposedBridge;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement;
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class FlagSecure extends BaseHook {
 

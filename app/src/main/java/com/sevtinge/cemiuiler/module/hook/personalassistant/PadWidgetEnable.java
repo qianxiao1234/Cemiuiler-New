@@ -2,7 +2,7 @@ package com.sevtinge.cemiuiler.module.hook.personalassistant;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class PadWidgetEnable extends BaseHook {
 

@@ -7,7 +7,7 @@ import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 
 import java.util.Set;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class ChargeAnimationStyle extends BaseHook {
 

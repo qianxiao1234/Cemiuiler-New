@@ -5,7 +5,7 @@ import android.view.MotionEvent;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 import kotlin.jvm.internal.Intrinsics;
 
 // from MIUI-EXTRA by Art-Chen

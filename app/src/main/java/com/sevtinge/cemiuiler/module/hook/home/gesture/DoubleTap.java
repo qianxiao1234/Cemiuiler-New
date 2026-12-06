@@ -8,7 +8,7 @@ import android.view.ViewConfiguration;
 import com.sevtinge.cemiuiler.module.app.GlobalActions;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class DoubleTap extends BaseHook {
 

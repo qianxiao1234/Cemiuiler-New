@@ -12,3 +12,7 @@ local.properties
 /app/beta
 /app/canary
 /app/debug
+/app/build
+/ezxhelper/build
+/xposed-compat/build
+/hidden-api/build

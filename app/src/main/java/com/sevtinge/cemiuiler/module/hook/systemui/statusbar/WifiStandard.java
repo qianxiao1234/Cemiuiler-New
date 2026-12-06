@@ -2,8 +2,8 @@ package com.sevtinge.cemiuiler.module.hook.systemui.statusbar;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XC_MethodHook.MethodHookParam;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook.MethodHookParam;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class WifiStandard extends BaseHook {
 

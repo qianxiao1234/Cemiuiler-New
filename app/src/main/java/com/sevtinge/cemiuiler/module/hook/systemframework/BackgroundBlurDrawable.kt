@@ -4,9 +4,9 @@ import android.graphics.Canvas
 import com.sevtinge.cemiuiler.utils.HookUtils
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils.logI
-import de.robv.android.xposed.IXposedHookZygoteInit
-import de.robv.android.xposed.XC_MethodHook
-import de.robv.android.xposed.XposedBridge
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookZygoteInit
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge
 
 class BackgroundBlurDrawable : IXposedHookZygoteInit {
     override fun initZygote(startupParam: IXposedHookZygoteInit.StartupParam) {

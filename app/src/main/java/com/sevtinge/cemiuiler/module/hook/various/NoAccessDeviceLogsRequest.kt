@@ -3,8 +3,8 @@ package com.sevtinge.cemiuiler.module.hook.various
 import com.github.kyuubiran.ezxhelper.ClassUtils.loadClass
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils
-import de.robv.android.xposed.XC_MethodHook
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 
 object NoAccessDeviceLogsRequest : BaseHook() {

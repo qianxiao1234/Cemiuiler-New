@@ -2,8 +2,8 @@ package com.sevtinge.cemiuiler.module.hook.thememanager;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XC_MethodReplacement;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class EnableFoldTheme extends BaseHook {
 

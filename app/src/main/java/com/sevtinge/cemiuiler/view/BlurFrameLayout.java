@@ -14,7 +14,7 @@ import androidx.annotation.RequiresApi;
 import com.sevtinge.cemiuiler.XposedInit;
 import com.sevtinge.cemiuiler.utils.DisplayUtils;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 @RequiresApi(Build.VERSION_CODES.S)
 public class BlurFrameLayout {

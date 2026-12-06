@@ -3,7 +3,7 @@ package com.sevtinge.cemiuiler
 import android.annotation.SuppressLint
 import android.content.Context
 import com.sevtinge.cemiuiler.utils.PrefsUtils.mPrefsName
-import de.robv.android.xposed.XposedBridge
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge
 
 @SuppressLint("StaticFieldLeak")
 object CrashRecord : Thread.UncaughtExceptionHandler {

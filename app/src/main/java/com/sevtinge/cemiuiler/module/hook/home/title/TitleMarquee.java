@@ -5,7 +5,7 @@ import android.widget.TextView;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class TitleMarquee extends BaseHook {
 

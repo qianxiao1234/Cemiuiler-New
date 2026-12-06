@@ -14,7 +14,7 @@ import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class VolumeSeparateControlForSettings extends BaseHook {
 

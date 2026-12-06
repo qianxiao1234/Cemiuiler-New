@@ -9,10 +9,10 @@ import com.sevtinge.cemiuiler.module.hook.settings.VolumeSeparateControlForSetti
 import com.sevtinge.cemiuiler.module.hook.systemframework.*
 import com.sevtinge.cemiuiler.module.hook.systemui.navigation.HandleLineCustom
 import com.sevtinge.cemiuiler.module.hook.tsmclient.AutoNfc
-import de.robv.android.xposed.IXposedHookInitPackageResources
-import de.robv.android.xposed.IXposedHookZygoteInit
-import de.robv.android.xposed.callbacks.XC_InitPackageResources
-import de.robv.android.xposed.callbacks.XC_LoadPackage.LoadPackageParam
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookInitPackageResources
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookZygoteInit
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_InitPackageResources
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_LoadPackage.LoadPackageParam
 
 private const val TAG = "Cemiuiler"
 
@@ -42,7 +42,9 @@ class XposedInit : BaseXposedInit(), IXposedHookInitPackageResources {
         }
 
         init(lpparam)
-        SystemFrameworkForCorePatch().handleLoadPackage(lpparam)
+        if ("system_server" == lpparam.processName) {
+            SystemFrameworkForCorePatch().handleLoadPackage(lpparam)
+        }
     }
 
     override fun handleInitPackageResources(resparam: XC_InitPackageResources.InitPackageResourcesParam) {

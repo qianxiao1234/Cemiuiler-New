@@ -6,8 +6,8 @@ import com.github.kyuubiran.ezxhelper.HookFactory.`-Static`.createHook
 import com.github.kyuubiran.ezxhelper.finders.MethodFinder.`-Static`.methodFinder
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.api.IS_INTERNATIONAL_BUILD
-import de.robv.android.xposed.XC_MethodHook
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 object DisableHideFile : BaseHook() {
     override fun init() {

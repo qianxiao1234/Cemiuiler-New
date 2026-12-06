@@ -4,7 +4,7 @@ import android.view.View
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.Helpers
 import com.sevtinge.cemiuiler.utils.devicesdk.isMoreAndroidVersion
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 object HideLockScreenStatusBar : BaseHook() {
     override fun init() {

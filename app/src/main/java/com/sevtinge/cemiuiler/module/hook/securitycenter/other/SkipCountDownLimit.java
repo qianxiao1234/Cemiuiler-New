@@ -6,7 +6,7 @@ import com.sevtinge.cemiuiler.module.base.BaseHook;
 
 import java.lang.reflect.Method;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class SkipCountDownLimit extends BaseHook {
 

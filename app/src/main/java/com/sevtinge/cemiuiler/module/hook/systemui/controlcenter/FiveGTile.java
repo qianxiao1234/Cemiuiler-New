@@ -14,8 +14,8 @@ import android.util.ArrayMap;
 import com.sevtinge.cemiuiler.R;
 import com.sevtinge.cemiuiler.utils.TileUtils;
 
-import de.robv.android.xposed.XC_MethodHook.MethodHookParam;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook.MethodHookParam;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 import miui.telephony.TelephonyManager;
 
 public class FiveGTile extends TileUtils {

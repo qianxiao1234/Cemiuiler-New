@@ -26,7 +26,7 @@ import android.widget.ImageView;
 
 import com.sevtinge.cemiuiler.utils.PrefsUtils;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class BatteryIndicatorView extends ImageView {
 

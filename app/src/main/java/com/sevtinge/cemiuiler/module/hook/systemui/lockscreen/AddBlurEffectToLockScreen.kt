@@ -7,9 +7,9 @@ import android.widget.ImageView
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.HookUtils
 import com.sevtinge.cemiuiler.utils.devicesdk.isAndroidU
-import de.robv.android.xposed.XC_MethodHook
-import de.robv.android.xposed.XposedBridge
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 object AddBlurEffectToLockScreen : BaseHook() {
     override fun init() {

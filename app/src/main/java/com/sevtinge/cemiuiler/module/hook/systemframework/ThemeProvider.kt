@@ -5,7 +5,7 @@ import com.github.kyuubiran.ezxhelper.HookFactory.`-Static`.createHooks
 import com.github.kyuubiran.ezxhelper.Log
 import com.github.kyuubiran.ezxhelper.finders.MethodFinder.`-Static`.methodFinder
 import com.sevtinge.cemiuiler.module.base.BaseHook
-import de.robv.android.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
 import miui.drm.DrmManager
 import miui.drm.ThemeReceiver
 

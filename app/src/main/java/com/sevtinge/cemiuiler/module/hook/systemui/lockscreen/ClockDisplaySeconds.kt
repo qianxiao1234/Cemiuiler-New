@@ -14,7 +14,7 @@ import com.github.kyuubiran.ezxhelper.finders.ConstructorFinder.`-Static`.constr
 import com.github.kyuubiran.ezxhelper.finders.MethodFinder.`-Static`.methodFinder
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.getObjectFieldAs
-import de.robv.android.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
 import java.lang.reflect.Method
 import java.text.SimpleDateFormat
 import java.util.*

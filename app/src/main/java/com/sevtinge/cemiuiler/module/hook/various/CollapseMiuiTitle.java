@@ -2,7 +2,7 @@ package com.sevtinge.cemiuiler.module.hook.various;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 import miui.app.ActionBar;
 
 public class CollapseMiuiTitle extends BaseHook {

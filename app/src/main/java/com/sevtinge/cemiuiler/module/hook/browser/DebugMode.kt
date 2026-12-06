@@ -8,8 +8,8 @@ import com.sevtinge.cemiuiler.utils.DexKit.dexKitBridge
 import com.sevtinge.cemiuiler.utils.DexKit.initDexKit
 import com.sevtinge.cemiuiler.utils.Helpers.getPackageVersionCode
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils
-import de.robv.android.xposed.XC_MethodReplacement
-import de.robv.android.xposed.XposedBridge
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge
 
 object DebugMode : BaseHook() {
     private var found = false

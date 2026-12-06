@@ -1,13 +1,13 @@
 package com.sevtinge.cemiuiler.module.hook.systemui;
 
 import static com.sevtinge.cemiuiler.utils.Helpers.hookAllMethods;
-import static de.robv.android.xposed.XposedHelpers.findClassIfExists;
+import static com.sevtinge.cemiuiler.compat.xposed.XposedHelpers.findClassIfExists;
 
 import com.sevtinge.cemiuiler.R;
 import com.sevtinge.cemiuiler.XposedInit;
 import com.sevtinge.cemiuiler.utils.Helpers.MethodHook;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class NotificationVolumeSeparateSlider {
     public static void initHideDeviceControlEntry(ClassLoader pluginLoader) {

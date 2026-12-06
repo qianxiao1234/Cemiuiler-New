@@ -2,7 +2,7 @@ package com.sevtinge.cemiuiler.utils.log
 
 import com.sevtinge.cemiuiler.BuildConfig
 import com.sevtinge.cemiuiler.module.base.BaseHook
-import de.robv.android.xposed.XposedBridge
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge
 
 object XposedLogUtilsKt {
     private val isDebugVersion = BuildConfig.BUILD_TYPE.contains("debug")

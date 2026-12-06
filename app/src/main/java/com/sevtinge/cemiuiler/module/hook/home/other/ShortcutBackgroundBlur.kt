@@ -20,9 +20,9 @@ import androidx.annotation.RequiresApi
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.*
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils
-import de.robv.android.xposed.XC_MethodHook
-import de.robv.android.xposed.XposedBridge
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 import kotlin.math.sqrt
 
 

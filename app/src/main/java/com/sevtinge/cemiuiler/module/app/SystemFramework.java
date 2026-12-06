@@ -47,7 +47,7 @@ import com.sevtinge.cemiuiler.module.hook.systemframework.network.N28Band;
 import com.sevtinge.cemiuiler.module.hook.systemframework.network.N5N8Band;
 import com.sevtinge.cemiuiler.module.hook.various.NoAccessDeviceLogsRequest;
 
-import de.robv.android.xposed.XposedBridge;
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge;
 
 
 public class SystemFramework extends BaseModule {
@@ -61,7 +61,10 @@ public class SystemFramework extends BaseModule {
         initHook(new FreeFormCount(), mPrefsMap.getBoolean("system_framework_freeform_count"));
         initHook(new FreeformBubble(), mPrefsMap.getBoolean("system_framework_freeform_bubble"));
         initHook(new DisableFreeformBlackList(), mPrefsMap.getBoolean("system_framework_disable_freeform_blacklist"));
-        initHook(RemoveSmallWindowRestrictions.INSTANCE, mPrefsMap.getBoolean("system_framework_disable_freeform_blacklist"));
+        // Avoid initializing the hook object (and its system_server-only classes) when disabled.
+        if (mPrefsMap.getBoolean("system_framework_disable_freeform_blacklist")) {
+            initHook(RemoveSmallWindowRestrictions.INSTANCE);
+        }
         initHook(new StickyFloatingWindows(), mPrefsMap.getBoolean("system_framework_freeform_sticky"));
         initHook(MultiFreeFormSupported.INSTANCE, mPrefsMap.getBoolean("system_framework_freeform_recents_to_small_freeform"));
         initHook(new OpenAppInFreeForm(), mPrefsMap.getBoolean("system_framework_freeform_jump"));

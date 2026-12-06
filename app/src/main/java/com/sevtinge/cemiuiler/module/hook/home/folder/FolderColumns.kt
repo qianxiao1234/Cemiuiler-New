@@ -5,7 +5,7 @@ import android.widget.GridView
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.findClass
 import com.sevtinge.cemiuiler.utils.hookAfterAllMethods
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 object FolderColumns : BaseHook() {
     override fun init() {

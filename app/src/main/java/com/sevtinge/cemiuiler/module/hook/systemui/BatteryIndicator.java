@@ -9,7 +9,7 @@ import android.widget.FrameLayout;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 import com.sevtinge.cemiuiler.view.BatteryIndicatorView;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class BatteryIndicator extends BaseHook {
 

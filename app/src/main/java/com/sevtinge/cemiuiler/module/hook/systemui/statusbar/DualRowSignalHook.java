@@ -16,7 +16,7 @@ import com.sevtinge.cemiuiler.utils.Helpers;
 import java.util.HashMap;
 import java.util.List;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class DualRowSignalHook extends BaseHook {
 

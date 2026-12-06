@@ -7,7 +7,7 @@ import com.sevtinge.cemiuiler.utils.DexKit.addUsingStringsEquals
 import com.sevtinge.cemiuiler.utils.DexKit.dexKitBridge
 import com.sevtinge.cemiuiler.utils.api.BlurDraw.getValueByFields
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 import java.lang.reflect.Modifier
 
 object NoAutoTurnOff : BaseHook() {

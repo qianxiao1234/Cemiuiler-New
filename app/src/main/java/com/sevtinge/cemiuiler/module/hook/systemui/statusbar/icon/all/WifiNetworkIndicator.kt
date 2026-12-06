@@ -2,7 +2,7 @@ package com.sevtinge.cemiuiler.module.hook.systemui.statusbar.icon.all
 
 import android.view.View
 import com.sevtinge.cemiuiler.module.base.BaseHook
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 object WifiNetworkIndicator : BaseHook() {
     var mVisibility = 0

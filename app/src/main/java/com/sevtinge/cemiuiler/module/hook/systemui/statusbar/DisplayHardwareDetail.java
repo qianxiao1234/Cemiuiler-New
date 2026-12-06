@@ -1,6 +1,6 @@
 package com.sevtinge.cemiuiler.module.hook.systemui.statusbar;
 
-import static de.robv.android.xposed.XposedHelpers.callMethod;
+import static com.sevtinge.cemiuiler.compat.xposed.XposedHelpers.callMethod;
 
 import android.annotation.SuppressLint;
 import android.content.Context;
@@ -32,7 +32,7 @@ import java.util.Locale;
 import java.util.Objects;
 import java.util.Properties;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class DisplayHardwareDetail extends BaseHook {
     boolean showDeviceTemp;

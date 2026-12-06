@@ -4,7 +4,7 @@ import android.content.Context;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class UnlockSuperWallpaper extends BaseHook {
     @Override

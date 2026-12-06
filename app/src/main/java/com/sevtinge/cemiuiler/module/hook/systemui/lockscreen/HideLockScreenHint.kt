@@ -3,8 +3,8 @@ package com.sevtinge.cemiuiler.module.hook.systemui.lockscreen
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.Helpers
 import com.sevtinge.cemiuiler.utils.devicesdk.isMoreAndroidVersion
-import de.robv.android.xposed.XC_MethodReplacement
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 object HideLockScreenHint : BaseHook() {
     override fun init() {

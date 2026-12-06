@@ -12,3 +12,10 @@
 -dontwarn com.android.internal.view.menu.MenuBuilder
 -allowaccessmodification
 -overloadaggressively
+
+# libxposed API 102 entry and compat layer
+-dontwarn io.github.libxposed.annotation.**
+-adaptresourcefilecontents META-INF/xposed/java_init.list
+-keep,allowoptimization,allowobfuscation public class * extends io.github.libxposed.api.XposedModule { public <init>(); }
+-keep class com.sevtinge.cemiuiler.XposedEntry { *; }
+-keep class com.sevtinge.cemiuiler.compat.xposed.** { *; }

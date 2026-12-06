@@ -6,7 +6,7 @@ import android.view.View;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class HideNavigationBar extends BaseHook {
     @Override

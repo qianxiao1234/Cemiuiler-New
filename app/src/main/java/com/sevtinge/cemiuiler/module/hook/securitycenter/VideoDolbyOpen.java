@@ -15,7 +15,7 @@ import org.luckypray.dexkit.result.MethodData;
 
 import java.util.function.Consumer;
 
-import de.robv.android.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
 
 public class VideoDolbyOpen extends BaseHook {
     @Override

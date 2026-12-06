@@ -36,6 +36,8 @@ public class SharedPrefsProvider extends ContentProvider {
         uriMatcher.addURI(AUTHORITY, "stringset/*", 4);
         uriMatcher.addURI(AUTHORITY, "test/*", 5);
         uriMatcher.addURI(AUTHORITY, "shortcut_icon/*", 6);
+        uriMatcher.addURI(AUTHORITY, "all", 7);
+        uriMatcher.addURI(AUTHORITY, "activate", 8);
     }
 
     @Override
@@ -50,6 +52,36 @@ public class SharedPrefsProvider extends ContentProvider {
 
     @Override
     public Cursor query(Uri uri, String[] projection, String selection, String[] selectionArgs, String sortOrder) {
+        if (uriMatcher.match(uri) == 7) {
+            MatrixCursor all = new MatrixCursor(new String[]{"name", "type", "value"});
+            if (prefs == null) return all;
+            for (java.util.Map.Entry<String, ?> entry : prefs.getAll().entrySet()) {
+                Object value = entry.getValue();
+                String type;
+                String text;
+                if (value instanceof Boolean) {
+                    type = "boolean";
+                    text = String.valueOf(value);
+                } else if (value instanceof Integer) {
+                    type = "int";
+                    text = String.valueOf(value);
+                } else if (value instanceof Long) {
+                    type = "long";
+                    text = String.valueOf(value);
+                } else if (value instanceof Float) {
+                    type = "float";
+                    text = String.valueOf(value);
+                } else if (value instanceof java.util.Set) {
+                    type = "set";
+                    text = String.join("\n", (java.util.Set<String>) value);
+                } else {
+                    type = "string";
+                    text = String.valueOf(value);
+                }
+                all.newRow().add(entry.getKey()).add(type).add(text);
+            }
+            return all;
+        }
         List<String> parts = uri.getPathSegments();
         // Log.e("parts", String.valueOf(parts));
         MatrixCursor cursor = new MatrixCursor(new String[]{"data"});
@@ -117,6 +149,14 @@ public class SharedPrefsProvider extends ContentProvider {
 
     @Override
     public Uri insert(Uri uri, ContentValues values) {
+        if (uriMatcher.match(uri) == 8) {
+            try {
+                PrefsUtils.mSharedPreferences.edit()
+                        .putLong("__lsp_activated_at", System.currentTimeMillis()).apply();
+            } catch (Throwable ignored) {
+            }
+            return uri;
+        }
         return null;
     }
 

@@ -10,7 +10,7 @@ import com.github.kyuubiran.ezxhelper.finders.MethodFinder.`-Static`.methodFinde
 
 import com.sevtinge.cemiuiler.module.base.BaseHook
 
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 class QSGrid : BaseHook() {
     override fun init() {

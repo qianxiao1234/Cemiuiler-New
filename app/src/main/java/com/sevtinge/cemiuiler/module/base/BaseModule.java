@@ -3,7 +3,7 @@ package com.sevtinge.cemiuiler.module.base;
 import com.sevtinge.cemiuiler.XposedInit;
 import com.sevtinge.cemiuiler.utils.PrefsMap;
 
-import de.robv.android.xposed.callbacks.XC_LoadPackage.LoadPackageParam;
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_LoadPackage.LoadPackageParam;
 
 public abstract class BaseModule implements IXposedHook {
 

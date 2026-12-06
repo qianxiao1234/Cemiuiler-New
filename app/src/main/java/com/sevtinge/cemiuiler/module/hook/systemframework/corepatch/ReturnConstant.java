@@ -1,7 +1,7 @@
 package com.sevtinge.cemiuiler.module.hook.systemframework.corepatch;
 
-import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XSharedPreferences;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XSharedPreferences;
 
 public class ReturnConstant extends XC_MethodHook {
     private final XSharedPreferences prefs;

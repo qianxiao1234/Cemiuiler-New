@@ -2,7 +2,7 @@ package com.sevtinge.cemiuiler.module.hook.securitycenter
 
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils
-import de.robv.android.xposed.callbacks.XC_InitPackageResources
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_InitPackageResources
 
 object SidebarLineCustom : BaseHook() {
 

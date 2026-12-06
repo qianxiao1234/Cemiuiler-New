@@ -2,7 +2,7 @@ package com.sevtinge.cemiuiler.module.hook.milink;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
 
 public class UnlockMiShare extends BaseHook {
     @Override

@@ -20,7 +20,7 @@ import com.sevtinge.cemiuiler.utils.callMethod
 import com.sevtinge.cemiuiler.utils.callMethodOrNull
 import com.sevtinge.cemiuiler.utils.hookAfterMethod
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 import java.io.File
 import java.lang.reflect.Method
 import java.text.DecimalFormat
@@ -122,7 +122,7 @@ object DisplayMoreApkInfoNew : BaseHook() {
                     mAppVersionCodeView.gravity = Gravity.START
                     mAppSdkView.gravity = Gravity.START
                     mAppSizeView.gravity = Gravity.START
-                    val mPackageName: String = mPkgInfo.applicationInfo.packageName
+                    val mPackageName: String = mPkgInfo.applicationInfo!!.packageName
                     val mAppVersionName: String
                     val mAppVersionCode: String
                     val mAppSdk: String
@@ -136,15 +136,15 @@ object DisplayMoreApkInfoNew : BaseHook() {
                         mAppVersionCode =
                             apkInfo.callMethod("getInstalledVersionCode").toString() + " ➟ " + mPkgInfo.longVersionCode
                         mAppSdk =
-                            mAppInfo.minSdkVersion.toString() + "-" + mAppInfo.targetSdkVersion + " ➟ " + mPkgInfo.applicationInfo.minSdkVersion + "-" + mPkgInfo.applicationInfo.targetSdkVersion
-                        val oldAppSize = Integer.valueOf(File(mAppInfo.sourceDir).length().toInt())
+                            mAppInfo!!.minSdkVersion.toString() + "-" + mAppInfo!!.targetSdkVersion + " ➟ " + mPkgInfo.applicationInfo!!.minSdkVersion + "-" + mPkgInfo.applicationInfo!!.targetSdkVersion
+                        val oldAppSize = Integer.valueOf(File(mAppInfo!!.sourceDir).length().toInt())
                         val oldAppSizeDistance = oldAppSize.toFloat().roundToInt() / 1000000f
                         mOldAppSize = format(oldAppSizeDistance) + " ➟ "
                     } else {
-                        mAppVersionName = mPkgInfo.versionName
+                        mAppVersionName = mPkgInfo.versionName!!
                         mAppVersionCode = mPkgInfo.longVersionCode.toString()
                         mAppSdk =
-                            mPkgInfo.applicationInfo.minSdkVersion.toString() + "-" + mPkgInfo.applicationInfo.targetSdkVersion
+                            mPkgInfo.applicationInfo!!.minSdkVersion.toString() + "-" + mPkgInfo.applicationInfo!!.targetSdkVersion
                     }
                     mAppVersionNameView.text =
                         modRes.getString(R.string.various_install_app_info_version_name) + ": " + mAppVersionName

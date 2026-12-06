@@ -2,7 +2,7 @@ package com.sevtinge.cemiuiler.module.hook.systemframework;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XC_MethodReplacement;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement;
 
 public class VolumeDisableSafe extends BaseHook {
 

@@ -53,10 +53,10 @@ fun getPackageInfoCompat(packageName: String, flags: Int = 0): PackageInfo =
         EzXHelper.appContext.packageManager.getPackageInfo(packageName, flags)
     }
 
-fun checkVersionName(): String = getPackageInfoCompat(EzXHelper.appContext.packageName).versionName
+fun checkVersionName(): String = getPackageInfoCompat(EzXHelper.appContext.packageName).versionName!!
 
 fun isAlpha(): Boolean =
-    getPackageInfoCompat(EzXHelper.appContext.packageName).versionName.contains("ALPHA", ignoreCase = true)
+    getPackageInfoCompat(EzXHelper.appContext.packageName).versionName?.contains("ALPHA", ignoreCase = true) == true
 
 fun isTablet(): Boolean = Resources.getSystem().getConfiguration().smallestScreenWidthDp >= 600
 

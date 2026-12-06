@@ -3,7 +3,7 @@ package com.sevtinge.cemiuiler.module.hook.home.folder;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class BigFolderItemMaxCount extends BaseHook {
 

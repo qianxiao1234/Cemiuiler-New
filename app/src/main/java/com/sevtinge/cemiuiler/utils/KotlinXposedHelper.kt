@@ -3,16 +3,16 @@
 package com.sevtinge.cemiuiler.utils
 
 import android.annotation.SuppressLint
-import android.content.res.XResources
+import com.sevtinge.cemiuiler.compat.xposed.XResources
 import com.github.kyuubiran.ezxhelper.EzXHelper.classLoader
 import com.github.kyuubiran.ezxhelper.Log
 import dalvik.system.BaseDexClassLoader
-import de.robv.android.xposed.XC_MethodHook
-import de.robv.android.xposed.XC_MethodHook.MethodHookParam
-import de.robv.android.xposed.XC_MethodReplacement
-import de.robv.android.xposed.XposedBridge.*
-import de.robv.android.xposed.XposedHelpers.*
-import de.robv.android.xposed.callbacks.XC_LayoutInflated
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook.MethodHookParam
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodReplacement
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge.*
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers.*
+import com.sevtinge.cemiuiler.compat.xposed.XC_LayoutInflated
 import java.io.BufferedReader
 import java.io.DataOutputStream
 import java.io.IOException

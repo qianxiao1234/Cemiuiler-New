@@ -4,8 +4,8 @@ import android.view.MotionEvent;
 
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class ToastSlideAgain extends BaseHook {
     public XC_MethodHook.Unhook unhook = null;

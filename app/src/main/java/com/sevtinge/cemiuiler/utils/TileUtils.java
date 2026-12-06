@@ -12,8 +12,8 @@ import android.widget.Switch;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 
-import de.robv.android.xposed.XC_MethodHook.MethodHookParam;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook.MethodHookParam;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public abstract class TileUtils extends BaseHook {
     Class<?> mResourceIcon;

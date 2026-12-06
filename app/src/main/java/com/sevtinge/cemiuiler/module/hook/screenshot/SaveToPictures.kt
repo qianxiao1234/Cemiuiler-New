@@ -1,7 +1,7 @@
 package com.sevtinge.cemiuiler.module.hook.screenshot
 
 import com.sevtinge.cemiuiler.module.base.BaseHook
-import de.robv.android.xposed.XposedHelpers
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers
 
 object SaveToPictures : BaseHook() {
     override fun init() {

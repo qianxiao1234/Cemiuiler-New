@@ -9,7 +9,7 @@ import com.sevtinge.cemiuiler.utils.Helpers;
 
 import java.util.ArrayList;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class ToastTime extends BaseHook {
     @Override

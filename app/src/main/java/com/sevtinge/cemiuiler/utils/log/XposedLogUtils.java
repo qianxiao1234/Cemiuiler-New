@@ -5,7 +5,7 @@ import java.util.Optional;
 import com.sevtinge.cemiuiler.BuildConfig;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 
-import de.robv.android.xposed.XposedBridge;
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge;
 
 
 public class XposedLogUtils {

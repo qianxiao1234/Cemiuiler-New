@@ -2,12 +2,14 @@
 
 <img width="" src="/imgs/icon.png" width=160 height=160 align="center">
 
-# Cemiuiler
+# Cemiuiler-New
 ### Make MIUI Great Again!
 
 简体中文&nbsp;&nbsp;|&nbsp;&nbsp;[English](/README_en-US.md) |&nbsp;&nbsp;[Português (Brasil)](/README_pt-BR.md)
 
 </div>
+
+> 该项目仅本人自用，已修复部分已失效或移植过程中出现的 bug。
 
 ## 支持的版本
 Android 11 ~ 13 的 MIUI 12.5 ~ 14

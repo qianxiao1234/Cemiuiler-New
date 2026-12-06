@@ -13,8 +13,8 @@ import com.sevtinge.cemiuiler.R;
 import com.sevtinge.cemiuiler.utils.TileUtils;
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 
-import de.robv.android.xposed.XC_MethodHook.MethodHookParam;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook.MethodHookParam;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class GmsTile extends TileUtils {
     public final String CheckGms = "com.google.android.gms";

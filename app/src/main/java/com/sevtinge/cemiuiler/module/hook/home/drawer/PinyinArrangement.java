@@ -7,7 +7,7 @@ import com.sevtinge.cemiuiler.module.base.BaseHook;
 
 import java.util.Locale;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class PinyinArrangement extends BaseHook {
     Locale locale;

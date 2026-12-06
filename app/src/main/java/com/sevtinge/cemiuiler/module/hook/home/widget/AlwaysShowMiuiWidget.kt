@@ -5,7 +5,7 @@ import com.github.kyuubiran.ezxhelper.HookFactory.`-Static`.createHook
 import com.github.kyuubiran.ezxhelper.finders.MethodFinder.`-Static`.methodFinder
 import com.sevtinge.cemiuiler.module.base.BaseHook
 import com.sevtinge.cemiuiler.utils.setObjectField
-import de.robv.android.xposed.XC_MethodHook
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook
 
 object AlwaysShowMiuiWidget : BaseHook() {
     override fun init() {

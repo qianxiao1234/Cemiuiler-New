@@ -8,9 +8,9 @@ import com.sevtinge.cemiuiler.module.hook.systemframework.corepatch.CorePatchFor
 import com.sevtinge.cemiuiler.module.hook.systemframework.corepatch.CorePatchForU;
 import com.sevtinge.cemiuiler.utils.log.XposedLogUtils;
 
-import de.robv.android.xposed.IXposedHookLoadPackage;
-import de.robv.android.xposed.IXposedHookZygoteInit;
-import de.robv.android.xposed.callbacks.XC_LoadPackage;
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookLoadPackage;
+import com.sevtinge.cemiuiler.compat.xposed.IXposedHookZygoteInit;
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_LoadPackage;
 
 public class SystemFrameworkForCorePatch implements IXposedHookLoadPackage, IXposedHookZygoteInit {
     public static final String TAG = "CorePatch";

@@ -8,7 +8,7 @@ import android.hardware.SensorManager;
 import com.sevtinge.cemiuiler.module.base.BaseHook;
 import com.sevtinge.cemiuiler.utils.ShakeManager;
 
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class ShakeDevice extends BaseHook {
     @Override

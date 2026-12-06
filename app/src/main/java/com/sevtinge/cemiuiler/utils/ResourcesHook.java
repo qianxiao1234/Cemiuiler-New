@@ -9,8 +9,8 @@ import android.util.SparseIntArray;
 
 import java.util.concurrent.ConcurrentHashMap;
 
-import de.robv.android.xposed.XposedBridge;
-import de.robv.android.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.XposedBridge;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
 
 public class ResourcesHook {
     private boolean hooksApplied = false;

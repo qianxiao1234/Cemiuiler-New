@@ -1,8 +1,7 @@
 pluginManagement {
     repositories {
-        gradlePluginPortal()
+        maven { url 'https://repo1.maven.org/maven2' }
         google()
-        mavenCentral()
     }
 }
 
@@ -10,6 +9,7 @@ pluginManagement {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
+        maven { url 'https://repo1.maven.org/maven2' }
         google()
         mavenCentral()
         maven {
@@ -22,3 +22,5 @@ dependencyResolutionManagement {
 rootProject.name = "Cemiuiler"
 include ':app'
 include ':hidden-api'
+include ':xposed-compat'
+include ':ezxhelper'

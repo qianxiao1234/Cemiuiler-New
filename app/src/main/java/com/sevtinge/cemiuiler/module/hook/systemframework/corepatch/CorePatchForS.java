@@ -1,12 +1,12 @@
 package com.sevtinge.cemiuiler.module.hook.systemframework.corepatch;
 
-import static de.robv.android.xposed.XposedBridge.hookMethod;
+import static com.sevtinge.cemiuiler.compat.xposed.XposedBridge.hookMethod;
 
 import java.lang.reflect.InvocationTargetException;
 
-import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XposedHelpers;
-import de.robv.android.xposed.callbacks.XC_LoadPackage;
+import com.sevtinge.cemiuiler.compat.xposed.XC_MethodHook;
+import com.sevtinge.cemiuiler.compat.xposed.XposedHelpers;
+import com.sevtinge.cemiuiler.compat.xposed.callbacks.XC_LoadPackage;
 
 public class CorePatchForS extends CorePatchForR {
     @Override
